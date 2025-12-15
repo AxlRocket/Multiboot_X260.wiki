@@ -1,3 +1,17 @@
+## Configuration
+
+**BIOS en version 1.49 (R02ET76W)**
+
+- Security -> Security Chip: Enabled (Intel PTT);
+- Memory Protection -> Execution Prevention: Enabled;
+- Virtualization -> Intel Virtualization Technology: Enabled;
+- Virtualization -> Vt-directed IO: Disabled;
+- Internal Device Access -> Bottom Cover Tamper Detection: must be Disabled;
+- Anti-Theft -> Computrace -> Current Setting: Disabled;
+- Secure Boot -> Secure Boot: Disabled;
+- UEFI/Legacy Boot: UEFI Only;
+- CSM Support: No
+
 ## Prérequis
 
 Voici la liste de ce dont vous aurez besoin :
