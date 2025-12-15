@@ -1,6 +1,6 @@
 Bienvenue sur le wiki de Multiboot_X260 !
 
-[1. Prérequis](#)  
+[1. Configuration et prérequis](#)  
 [2. Installer MacOS](#)  
 [3. Installer Windows](#)  
 [4. Installer Debian](#)  
