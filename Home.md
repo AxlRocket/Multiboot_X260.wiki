@@ -1,4 +1,6 @@
-Bienvenue sur le wiki de Multiboot_X260 !
+Bienvenue sur le wiki de Multiboot_X260 !  
+  
+Avant de commencer je vous invite à aller chercher un petit café
 
 - [0. Configuration et prérequis](https://github.com/AxlRocket/Multiboot_X260/wiki/0.-Configuration-&-Pr%C3%A9requis)  
 - [1. Installation de MacOS](https://github.com/AxlRocket/Multiboot_X260/wiki/1.-Installation-de-MacOS)  
@@ -9,4 +11,9 @@ Bienvenue sur le wiki de Multiboot_X260 !
   
 -----  
   
-- [6. Système par défaut](https://github.com/AxlRocket/Multiboot_X260/wiki/6.-Syst%C3%A8me-par-d%C3%A9faut)
+- [6. Système par défaut](https://github.com/AxlRocket/Multiboot_X260/wiki/6.-Syst%C3%A8me-par-d%C3%A9faut)  
+  
+-----
+  
+Merci à la communauté Reddit [r/hackintosh](https://www.reddit.com/r/hackintosh/)  
+Merci également à [SuhailSherief](https://github.com/SuhailSherief/ThinkPad-x260-macOS-OpenCore) et à [celerond256](https://github.com/celerond256/X260-Opencore-Hackintosh)  
