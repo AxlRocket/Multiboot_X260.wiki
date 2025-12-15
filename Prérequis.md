@@ -1,7 +1,7 @@
 ## Configuration
 
+**BIOS en version 1.49 (R02ET76W)**  
 > [!IMPORTANT]
-> BIOS en version 1.49 (R02ET76W)
 > Je mets ma version de BIOS à titre indicatif, je ne sais pas si c'est cette version la plus compatible
 
 - Security -> Security Chip: Enabled (Intel PTT);
